@@ -135,6 +135,9 @@ Potential extensions include:
 * Expanded model comparisons
 
 ---
+##Authors
+-Rachana A
+-Priyanka M P
 
 ## Conclusion
 
